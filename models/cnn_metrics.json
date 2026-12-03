@@ -1,0 +1,69 @@
+{
+  "accuracy": 0.8070175438596491,
+  "precision_macro": 0.811489898989899,
+  "recall_macro": 0.8037037037037038,
+  "f1_macro": 0.8032455392530773,
+  "confusion_matrix": [
+    [
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      6,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      0,
+      6
+    ]
+  ],
+  "classes": [
+    "computer",
+    "control",
+    "electrical",
+    "measurement",
+    "pneumatic",
+    "tool"
+  ],
+  "modelo": "ResNet50 (ImageNet pre-entrenado)",
+  "epochs": 8,
+  "learning_rate": 0.001,
+  "batch_size": 8,
+  "nota": "Entrenamiento realizado en Google Colab con GPU T4. Metricas exportadas para el reporte del Avance 2."
+}

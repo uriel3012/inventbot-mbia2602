@@ -1,0 +1,37 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Archivos grandes de modelo (demasiado pesados para GitHub)
+*.pth
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Streamlit
+.streamlit/
+
+# Documentos generados
+*.pdf
+
+# Credenciales (asegurar que nunca se suban)
+config.py
+credentials.json
+secrets.toml
+.env
