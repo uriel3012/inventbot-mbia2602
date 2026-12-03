@@ -16,7 +16,7 @@ import sys
 import json
 import base64
 from io import BytesIO
-from PIL import Image
+from PIL import Image, ImageStat
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
