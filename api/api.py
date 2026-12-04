@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from src.agent import get_agent
-from models.mock_inventory import get_all_products
+from models.db_access import get_all_products, get_product_by_id, get_product_count, get_user_count
 
 app = Flask(__name__)
 CORS(app)
@@ -44,9 +44,10 @@ def health_check():
             "nlp": "enabled",
             "agent": "enabled",
             "vision": "simulated",
-            "inventory": "mock_data"
+            "inventory": "sqlite_db"
         },
-        "products_count": len(get_all_products())
+        "products_count": get_product_count(),
+        "users_count": get_user_count()
     })
 
 

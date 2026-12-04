@@ -107,7 +107,7 @@ class DeliberativeLayer:
     """
 
     def __init__(self):
-        from models.mock_inventory import (
+        from models.db_access import (
             get_all_products, get_product_by_name, get_product_by_code,
             get_low_stock, get_products_by_type, get_product_by_id,
             get_operations_by_product
